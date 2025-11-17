@@ -1,0 +1,8 @@
+com\iniyabuilders\contact_backend\controller\ContactController.class
+com\iniyabuilders\contact_backend\controller\ContactForm.class
+com\iniyabuilders\contact_backend\config\CorsConfig.class
+com\iniyabuilders\contact_backend\config\CorsConfig$1.class
+com\iniyabuilders\contact_backend\service\EmailService.class
+com\iniyabuilders\contact_backend\model\MailRequest.class
+com\iniyabuilders\contact_backend\controller\HomeController.class
+com\iniyabuilders\contact_backend\ContactBackendApplication.class
